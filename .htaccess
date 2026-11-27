@@ -1,6 +1,0 @@
-Options -Indexes
-RewriteEngine on
-# Permite URLs sin ".php" (p. ej. /servicios o /contacto)
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}\.php -f
-RewriteRule ^([^/]+)$ $1.php [L]
